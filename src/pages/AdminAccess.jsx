@@ -69,7 +69,7 @@ const AVAILABLE_APPS = [
     id: "realestate",
     name: "Real Estate Casanova",
     url: "https://realestatecasanova.base44.app",
-    logo: "https://media.base44.com/images/public/6984ed4eb1da7b09d079f855/0035166c1f199e364dd151775d82fd56_generated_image.png"
+    logo: "https://media.base44.com/images/public/6984ed4eb1da7b09d079f855/fad2751d6187a44fffef2840c27aa350_generated_image.png"
   }
 ];
 
