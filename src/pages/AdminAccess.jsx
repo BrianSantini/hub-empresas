@@ -64,6 +64,12 @@ const AVAILABLE_APPS = [
     name: "Vicentin",
     url: "https://vicentin.base44.app",
     logo: "https://media.base44.com/images/public/user_69779fb8f95372b031170b19/56e490662_arton163049.jpg"
+  },
+  {
+    id: "realestate",
+    name: "Real Estate Casanova",
+    url: "https://realestatecasanova.base44.app",
+    logo: "https://media.base44.com/images/public/6984ed4eb1da7b09d079f855/a034476448ed009f49ec51ef2ff7f914_generated_image.png"
   }
 ];
 
